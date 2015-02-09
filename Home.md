@@ -1,7 +1,11 @@
 1. Périmètre du projet et fonctionnalités indispensables (site web Single-page)
     1. En tant que xebian je veux pouvoir choisir entre deux photos de xebian correspondant au nom qui m'est demandé afin de pouvoir apprendre par coeur le nom de chaque xebian.
-    2. En tant que xebian je veux visualiser mon score en pourcentage afin de savoir si je connais suffisamment bien le nom de chaque xebian.
-    3. En tant que xebian je veux visualiser les trois xebians qui connaissent le mieux le nom de chaque xebian afin de me donner envie de faire parti de ce top 3.
+    2. En tant que xebian je veux visualiser le nombre de bonnes réponses en fonction du nombre de questions afin de savoir si je connais suffisamment bien le nom de chaque xebian.
+    3. En tant que xebian je veux visualiser les trois xebians qui connaissent le mieux le nom de chaque xebian (rapport entre nombre de bonnes réponses sur nombre de réponses total) afin de me donner envie de faire parti de ce top 3.
+
+1. Fonctionnalités annexes
+    1. En tant que nouveau Xebian disposant d'une photo dans l'intranet je veux que ma photo apparaisse de manière aléatoire dans certaines questions afin que la liste des Xebians soit toujours à jour.
+    1. En tant que Xebian je veux savoir si je suis connu par mes pairs afin de mesurer ma popularité.
 
 1. Méthode de connexion par les xebians (Google Apps 4 Biz ?)
 
